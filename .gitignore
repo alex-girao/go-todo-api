@@ -1,0 +1,26 @@
+# Binário compilado
+todo-api
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Cache de testes
+*.test
+*.out
+
+# Cache do Go
+/vendor/
+go.sum
+
+# Variáveis de ambiente
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
