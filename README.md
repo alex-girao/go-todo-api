@@ -1,6 +1,6 @@
 # todo-api
 
-API REST de tarefas construída com Go puro (sem frameworks externos), ideal para aprender os fundamentos da linguagem.
+API REST de tarefas construída com Go puro (sem frameworks externos).
 
 ## Pré-requisitos
 
@@ -14,10 +14,10 @@ API REST de tarefas construída com Go puro (sem frameworks externos), ideal par
 ```bash
 # Clone o repositório
 git clone https://github.com/alex-girao/go-todo-api.git
-cd todo-api
+cd go-todo-api
 
 # Inicialize o módulo (caso ainda não exista o go.mod)
-go mod init todo-api
+go mod init go-todo-api
 
 # Rode o servidor
 go run main.go
@@ -28,7 +28,7 @@ O servidor sobe em `http://localhost:8080`.
 ## Estrutura do projeto
 
 ```
-todo-api/
+go-todo-api/
 ├── main.go           # Ponto de entrada, configuração do servidor
 ├── handlers/
 │   └── todo.go       # Lógica HTTP dos endpoints
